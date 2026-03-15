@@ -36,18 +36,16 @@ class Paddle(Turtle):
 
 paddle = Paddle((-375,0))
 
+#Controlling the paddle
 screen.listen()
 screen.onkeypress(paddle.start_up,"w")
 screen.onkeyrelease(paddle.stop_up,"w")
 screen.onkeypress(paddle.start_down,"s")
 screen.onkeyrelease(paddle.stop_down,"s")
-# Main Game Loop
+
 while True:
     time.sleep(0.015)
-    paddle.move()  # Move the paddle every frame if a key is held
+    paddle.move()  
     screen.update()    
 
-    
-
-#Exit when you click on the screen
 screen.exitonclick()
